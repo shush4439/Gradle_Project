@@ -1,21 +1,5 @@
-# Gradle
-.gradle/
-build/
+# Ignore Gradle project-specific cache directory
+.gradle
 
-# Java
-*.class
-*.log
-
-# IDEs
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Others
-/local.properties
-.env
+# Ignore Gradle build output directory
+build

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.AppTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2025-06-20T12:18:56.768Z" hostname="Ubuntu25DT-44" time="0.007">
+  <properties/>
+  <testcase name="emptyExampleTest" classname="org.example.AppTest" time="0.003"/>
+  <testcase name="testReverseEmptyString" classname="org.example.AppTest" time="0.001"/>
+  <testcase name="testAddPositiveAndNegative" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testIsPrimeWithPrimeNumber" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testAddPositiveNumbers" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testAddNegativeNumbers" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testAddMaxInt" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testAddMinInt" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testReversePalindrome" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testIsPrimeWithNonPrimeNumber" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testIsPrimeWithNumberLessThan2" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testReverseWithSpaces" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testReverseRegularString" classname="org.example.AppTest" time="0.0"/>
+  <testcase name="testAddWithZero" classname="org.example.AppTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

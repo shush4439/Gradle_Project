@@ -11,4 +11,79 @@ public class AppTest {
         App classUnderTest = new App();
         assertNotNull(classUnderTest);
     }
+////////Add Test:///////////////////
+    @Test
+    public void testAddPositiveNumbers() {
+        assertEquals(5, App.add(2, 3));
+    }
+
+    @Test
+    public void testAddNegativeNumbers() {
+        assertEquals(-5, App.add(-2, -3));
+    }
+
+    @Test
+    public void testAddPositiveAndNegative() {
+        assertEquals(1, App.add(4, -3));
+    }
+
+    @Test
+    public void testAddWithZero() {
+        assertEquals(3, App.add(3, 0));
+        assertEquals(3, App.add(0, 3));
+    }
+
+    @Test
+    public void testAddMaxInt() {
+        assertEquals(Integer.MIN_VALUE, App.add(Integer.MAX_VALUE, 1));
+    }
+
+    @Test
+    public void testAddMinInt() {
+        assertEquals(0, App.add(Integer.MIN_VALUE, -Integer.MIN_VALUE));
+    }
+//////////////////////////////
+
+////////Is Prime Test:///////////////////
+
+    @Test
+    public void testIsPrimeWithPrimeNumber() {
+        assertTrue(App.isPrime(7));
+    }
+
+    @Test
+    public void testIsPrimeWithNonPrimeNumber() {
+        assertFalse(App.isPrime(8));
+    }
+
+    @Test
+    public void testIsPrimeWithNumberLessThan2() {
+        assertFalse(App.isPrime(1));
+        assertFalse(App.isPrime(0));
+        assertFalse(App.isPrime(-5));
+    }
+//////////////////////////////////
+
+////////////Reverse Test://////////////////
+
+    @Test
+    public void testReverseRegularString() {
+        assertEquals("olleh", App.reverse("hello"));
+    }
+
+    @Test
+    public void testReverseEmptyString() {
+        assertEquals("", App.reverse(""));
+    }
+
+    @Test
+    public void testReversePalindrome() {
+        assertEquals("madam", App.reverse("madam"));
+    }
+
+    @Test
+    public void testReverseWithSpaces() {
+        assertEquals(" dlrow olleh", App.reverse("hello world "));
+    }
+////////////////////////////////
 }

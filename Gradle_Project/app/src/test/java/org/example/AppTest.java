@@ -85,5 +85,107 @@ public class AppTest {
     public void testReverseWithSpaces() {
         assertEquals(" dlrow olleh", App.reverse("hello world "));
     }
-////////////////////////////////
+///////////Factorial Test://///////////////////
+    @Test
+    public void testFactorialOfZero() {
+        assertEquals(1, App.factorial(0));
+    }
+
+    @Test
+    public void testFactorialOfOne() {
+        assertEquals(1, App.factorial(1));
+    }
+
+    @Test
+    public void testFactorialOfSmallNumber() {
+        assertEquals(2, App.factorial(2));
+        assertEquals(6, App.factorial(3));
+        assertEquals(24, App.factorial(4));
+        assertEquals(120, App.factorial(5));
+    }
+
+    @Test
+    public void testFactorialOfLargerNumber() {
+        assertEquals(3628800, App.factorial(10)); // 10!
+    }
+
+    @Test
+    public void testFactorialNegativeThrowsException() {
+        assertThrows(IllegalArgumentException.class, () -> {
+            App.factorial(-1);
+        });
+    }
+
+    @Test
+    public void testFactorialOfMaxSafeInput() {
+        assertEquals(479001600, App.factorial(12));
+    }
+
+}
+//////////// is polindrom Test:///////////////
+    @Test
+    public void testSimplePalindrome() {
+        assertTrue(App.isPalindrome("madam"));
+        assertTrue(App.isPalindrome("racecar"));
+    }
+
+    @Test
+    public void testPalindromeWithMixedCase() {
+        assertTrue(App.isPalindrome("MadAm"));
+        assertTrue(App.isPalindrome("RaceCar"));
+    }
+    @Test
+    public void testPalindromeWithSpacesAndPunctuation() {
+        assertTrue(App.isPalindrome("A man, a plan, a canal: Panama"));
+        assertTrue(App.isPalindrome("No 'x' in Nixon"));
+    }
+
+    @Test
+    public void testNonPalindromeWords() {
+        assertFalse(App.isPalindrome("hello"));
+        assertFalse(App.isPalindrome("uri"));
+    }
+
+    @Test
+    public void testEmptyString() {
+        assertTrue(App.isPalindrome(""));
+    }
+
+    @Test
+    public void testSingleCharacter() {
+        assertTrue(App.isPalindrome("a"));
+        assertTrue(App.isPalindrome("Z"));
+    }
+
+    @Test
+    public void testOnlyNonAlphanumericCharacters() {
+        assertTrue(App.isPalindrome("!!!"));
+    }
+///////////////List Averege Test://///////////////
+@Test
+    public void testAverageOfPositiveNumbers() {
+        assertEquals(3.0, App.average(new int[]{1, 2, 3, 4, 5}), 0.0001);
+    }
+
+    @Test
+    public void testAverageOfNegativeNumbers() {
+        assertEquals(-3.0, App.average(new int[]{-1, -2, -3, -4, -5}), 0.0001);
+    }
+
+    @Test
+    public void testAverageWithMixedNumbers() {
+        assertEquals(0.0, App.average(new int[]{-2, 0, 2}), 0.0001);
+    }
+
+    @Test
+    public void testAverageWithSingleElement() {
+        assertEquals(42.0, App.average(new int[]{42}), 0.0001);
+    }
+
+    @Test
+    public void testAverageThrowsOnEmptyArray() {
+        assertThrows(IllegalArgumentException.class, () -> {
+            App.average(new int[]{});
+        });
+    }
 }

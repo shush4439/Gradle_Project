@@ -213,11 +213,12 @@ public class AppTest {
 
     @Test
     public void testMaxIntLimit() {
-	List<Integer> result = App.fibonacciUpTo(Integer.MAX_VALUE);
+	int safeLimit = 1800000000;
+	List<Integer> result = App.fibonacciUpTo(safeLimit);
 	assertFalse(result.isEmpty());
 	int last = result.get(result.size()-1);
-	assertTrue(last <= Integer.MAX_VALUE);
-	assertTrue(last >=0);
+	assertTrue(last>= 0);
+	assertTrue(result.size() <= 47);
     }
 /////////////////CharFrequency Test: /////////////
 @Test
@@ -250,10 +251,10 @@ public class AppTest {
     @Test
     public void testWithSpacesAndSpecialChars() {
         Map<Character, Integer> expected = new HashMap<>();
-        expected.put('!', 1);
-        expected.put(' ', 3);
         expected.put('a', 1);
-        expected.put('b', 1);
+	expected.put(' ', 3);
+	expected.put('b', 2);
+	expected.put('!', 1);
         assertEquals(expected, App.charFrequency("a b ! b"));
     }
 

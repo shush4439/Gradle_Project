@@ -1,132 +1,148 @@
-חברי הקבוצה:
+# קבוצת הפיתוח
+
+**חברי הקבוצה:**  
 עדן לביא, אורי לוי, מאיה לוטואק
 
-הפונקציות של עדן:
+---
 
-add(int a, int b)
+## הפונקציות של כל חבר בקבוצה
 
-isPrime(int n)
+### עדן לביא
+- add(int a, int b)
+- isPrime(int n)
+- reverse(String s)
 
-reverse(String s)
+### מאיה לוטואק
+- fibonacciUpTo(int n)
+- charFrequency(String input)
+- filterEvens(List<Integer> list)
 
-הפונקציות של מאיה:
+### אורי לוי
+- factorial(int n)
+- isPalindrome(String s)
+- average(int[] arr)
 
-fibonacciUpTo(int n)
+---
 
-charFrequency(String input)
+## מדריך למשתמש – שלבי גישה לסקריפטים
 
-filterEvens(List<Integer> list)
+1. לאחר פתיחת ה-terminal יש להירשם למערכת באמצעות שם משתמש ומייל שרשומים ב-GitHub:  
+   **git config --global user.name “[your name]”**  
+   **git config --global user.email “[your email]”**
 
-הפונקציות של אורי :
+2. יש ליצור local repository על ידי הפקודה:  
+   **git init**
 
-factorial(int n)
+3. יש להוסיף remote origin חדש:  
+   **git remote add origin “https://github.com/shush4439/Gradle_Project.git”**
 
-isPalindrome(String s)
+4. לאחר מכן יש למשוך את הקוד מה-GitHub. לאחר הפקודה תתבקשו להכניס שם משתמש ו-token במקום סיסמה:  
+   **git pull origin master**
 
-average(int[] arr)
+5. תופיע תיקיית Gradle_Project, יש להיכנס אליה:  
+   **cd Gradle_Project**
 
-	
+6. כדי לגשת לקובץ App.java מהנתיב Gradle_Project:  
+   **cd app/src/main/java/org/example**
 
-שלבי הגישה לסקריפטים - מדריך למשתמש:
+7. כדי לגשת לקובץ AppTest.java מהנתיב Gradle_Project:  
+   **cd app/src/test/java/org/example**
 
-לאחר פתיחת הterminal יש לכתוב:
+8. ניתן להציג את שמות הקבצים בתיקייה באמצעות הפקודה:  
+   **ls -l**
 
-דבר ראשון יש להירשם אל המערכת באמצעות שם משתמש ומייל שרשומים בgitHub:
-git config  -- global user.name “[your name]”
-git config  -- global user.email “[your email]”
-יש ליצור local repository:
-git init
-יש להוסיף remote origin חדש:
-git remote add origin “https://github.com/shush4439/Gradle_Project.git”
-לאחר מכן יש לעשות משיכה לקוד מהgithub. לאחר הפקודה המוצגת למטה תתבקשו להכניס שם משתמש וכתובת token במקום הסיסמה:
-git pull origin master
-לאחר מכן תופיע התיקייה Gradle_Project ויש להיכנס אליה באמצעות הפקודה הבאה:
-cd Gradle_Project
-לשלבי גישה לקובץ App.java מהנתיב Gradle_Project:
-cd app/src/main/java/org/example
-לשלבי גישה לקובץ AppTest.java מהנתיב Gradle_Project:
-cd app/src/test/java/org/example
+9. ניתן להריץ כל קובץ באמצעות:  
+   **./[name of the file]**
 
-ניתן להסתכל על שמות הקבצים באמצעות הפקודה:
-ls -l
-ניתן להריץ כל קובץ על ידי הפקודה:
-./[name of the file]
-לכניסה לקוד הקובץ, יש לכתוב את הפקודה:
-nano [name of the file]
+10. כדי לערוך את הקוד של קובץ מסוים, יש להקליד:  
+    **nano [name of the file]**
 
-להרצת קובץ AppTest.java לצורך בדיקת תקינות הפונקציות (שבתוך הקובץ), מתוך הנתיב Gradle_Project:
-./gradlew test
+11. להריץ את קובץ AppTest.java לצורך בדיקת תקינות הפונקציות (שבתוך הקובץ), מתוך תיקיית Gradle_Project:  
+    **./gradlew test**
 
+---
 
+## נקודות קצה (Test Cases) עבור כל פונקציה
 
+### add
+- testAddPositiveNumbers — חיבור שני מספרים חיוביים (2+3=5).  
+- testAddNegativeNumbers — חיבור שני מספרים שליליים (-2-3=-5).  
+- testAddPositiveAndNegative — חיבור מספר חיובי ומספר שלילי (4-3=1).  
+- testAddWithZero — חיבור מספר עם אפס (3+0=3).  
+- testAddMaxInt — חיבור של מספר עם המספר המקסימלי (1 + max.value = min.value).  
+- testAddMinInt — חיבור של המספר הקטן ביותר עם עצמו (min.value + min.value = 0).
 
+---
 
-נקודות קצה עבור כל פונקציה:
+### isPrime
+- testIsPrimeWithPrimeNumber — בדיקת מספר ראשוני (7).  
+- testIsPrimeWithNonPrimeNumber — בדיקת מספר לא ראשוני (8).  
+- testIsPrimeWithNumberLessThan2 — החזרת false עבור מספרים קטנים מ-2 (1, 0, -5).
 
+---
 
-עבור פונקציית add:
-המתודה testAddPositiveNumbers בודקת תקינות של חיבור שני מספרים חיוביים (2+3=5).
-המתודה testAddNegativeNumbers בודקת תקינות של חיבור שני מספרים שליליים (-2-3=-5).
-המתודה testAddPositiveAndNegative בודקת תקינות של חיבור מספר חיובי ומספר שלילי (4-3=1).
-המתודה testAddWithZero בודקת תקינות של חיבור מספר עם אפס (3+0=3).
-המתודה testAddMaxInt בודקת תקינות של חיבור של מספר עם המספר המקסימלי ביותר (1+max.value = min.value).
-המתודה testAddMinInt בודקת תקינות של חיבור של המספר הקטן ביותר עם עצמו (min.value+min.value =0).
+### reverse
+- testReverseRegularString — הפיכת מחרוזת רגילה ("hello" → "olleh").  
+- testReverseEmptyString — הפיכת מחרוזת ריקה ("" → "").  
+- testReversePalindrome — הפיכת פולינדרום ("madam" → "madam").  
+- testReverseWithSpaces — הפיכת מחרוזות עם רווחים ("hello world " → " dlrow olleh").
 
-עבור פונקציית isPrime:
-המתודה testIsPrimeWithPrimeNumber בודקת תקינות עבור קליטת מספר ראשוני (7).
-המתודה testIsPrimeWithNonPrimeNumber בודקת תקינות עבור קליטת מספר לא ראשוני (8).
-המתודה testIsPrimeWithNumberLessThan2 בודקת שהפונקציה מחזירה false עבור מספרים הקטנים מ-2 (1, 0, -5).
+---
 
-עבור פונקציית reverse:
-המתודה testReverseRegularString בודקת שהקלט "hello" מחזיר "olleh".
-המתודה testReverseEmptyString בודקת תקינות עבור קלט ריק. ("" יחזיר "").
-המתודה testReversePalindrome בודקת תקינות עבור פולינדרום ("madam" יחזיר "madam").
-המתודה testReverseWithSpaces בודקת תקינות עבור קליטת מחרוזות עם רווחים ("hello world " יחזיר " dlrow olleh").
+### factorial
+- testFactorialOfZero — מחזירה 1 עבור קלט 0.  
+- testFactorialOfOne — מחזירה 1 עבור קלט 1.  
+- testFactorialOfSmallNumber — בדיקות עבור 2, 3, 4, 5.  
+- testFactorialOfLargerNumber — בדיקה עבור 10.  
+- testFactorialNegativeThrowsException — זורקת חריגה עבור קלט שלילי.  
+- testFactorialOfMaxSafeInput — בדיקה עבור הקלט הגבוה ביותר שאינו גורם לחריגה (12).
 
+---
 
-עבור פונקציית factorial:
-- המתודה testFactorialOfZero בודקת שהפונקציה מחזירה 1 עבור הקלט 0.
-- המתודה testFactorialOfOne בודקת שהפונקציה מחזירה 1 עבור הקלט 1.
-- המתודה testFactorialOfSmallNumber בודקת את תקינות הפונקציה עבור מספרים קטנים: 2, 3, 4, ו־5.
-- המתודה testFactorialOfLargerNumber בודקת את הפלט עבור מספר גדול יותר – 10.
-- המתודה testFactorialNegativeThrowsException בודקת שהפונקציה זורקת חריגה עבור קלט שלילי.
-- המתודה testFactorialOfMaxSafeInput בודקת את הפלט עבור הקלט הגבוה ביותר שאינו גורם לחריגה (12).
+### isPalindrome
+- testSimplePalindrome — מילים פשוטות שהן פלינדרום.  
+- testPalindromeWithMixedCase — פלינדרומים עם אותיות גדולות וקטנות מעורבות.  
+- testPalindromeWithSpacesAndPunctuation — פלינדרומים עם רווחים וסימני פיסוק.  
+- testNonPalindromeWords — מילים שאינן פלינדרום.  
+- testEmptyString — מחרוזת ריקה נחשבת לפלינדרום.  
+- testSingleCharacter — תווים בודדים.  
+- testOnlyNonAlphanumericCharacters — תווים שאינם אותיות או ספרות.
 
-עבור פונקציית isPalindrome:
-- המתודה testSimplePalindrome בודקת מילים פשוטות שהן פלינדרום.
-- המתודה testPalindromeWithMixedCase בודקת פלינדרומים עם אותיות גדולות וקטנות מעורבות.
-- המתודה testPalindromeWithSpacesAndPunctuation בודקת פלינדרומים שכוללים רווחים וסימני פיסוק.
-- המתודה testNonPalindromeWords בודקת מילים שאינן פלינדרום.
-- המתודה testEmptyString בודקת שהמחרוזת הריקה נחשבת לפלינדרום.
-- המתודה testSingleCharacter בודקת תווים בודדים – אות אחת בלבד.
-- המתודה testOnlyNonAlphanumericCharacters בודקת תווים שאינם אותיות או ספרות בלבד.
+---
 
-עבור פונקציית average:
-- המתודה testAverageOfPositiveNumbers בודקת חישוב ממוצע של מספרים חיוביים.
-- המתודה testAverageOfNegativeNumbers בודקת חישוב ממוצע של מספרים שליליים.
-- המתודה testAverageWithMixedNumbers בודקת חישוב ממוצע של מספרים חיוביים ושליליים יחד.
-- המתודה testAverageWithSingleElement בודקת חישוב ממוצע כאשר יש רק איבר אחד במערך.
-- המתודה testAverageThrowsOnEmptyArray בודקת שהפונקציה זורקת חריגה כאשר המערך ריק.
+### average
+- testAverageOfPositiveNumbers — ממוצע של מספרים חיוביים.  
+- testAverageOfNegativeNumbers — ממוצע של מספרים שליליים.  
+- testAverageWithMixedNumbers — ממוצע של מספרים חיוביים ושליליים יחד.  
+- testAverageWithSingleElement — ממוצע עם איבר אחד במערך.  
+- testAverageThrowsOnEmptyArray — זורקת חריגה כאשר המערך ריק.
 
-עבור פונקציית fibonacciUpTo:
-- המתודה testNegativeInput בודקת שהפונקציה זורקת חריגה במקרה של מספר שלילי.
-- המתודה testZero בודקת תקינות הפונקציה עבור ערך הפרמטר n=0, כלומר שהפונקציה מחזירה את הרשימה (0)
-- המתודה testOne בודקת תקינות הפונקציה עבור ערך הפרמטר n=1, כלומר שהפונקציה מחזירה את הרשימה (0,1,1)
-- המתודה testTwo בודקת תקינות הפונקציה עבור ערך הפרמטר n=2, כלומר שהפונקציה מחזירה את הרשימה (0,1,1,2)
-- המתודה testMaxIntLimit בודקת תקינות הפונקציה עבור הקצה העליון של התחום החוקי של הקלט.
+---
 
-עבור פונקציית CharFrequency:
-- המתודה testCharFrequencyEmptyString בודקת תקינות הפונקציה עבור ערך מחרוזת ריק.
-- המתודה testSingleCharForCharFreq בודקת תקינות פונקציה עבור קלט של תו יחיד.
-- המתודה testReaptedCharacters בודקת תקינות פונקציה עבור קלט של כמה תווים מאותו סוג.
-- המתודה testMultipleCharacters בודקת תקינות פונקציה עבור קלט של מחרוזת עם כמה תווים שונים שלא מאותו הסוג
-- המתודה testWithSpacesAndSpecialChars בודקת תקינות פונקציה עבור קלט של מחרוזת הכוללת בתוכה רווחים (" ") וסממנים מיוחדים (כגון !, # וכו.)
-- המתודה testCaseSensitivity בודקת תקינות פונקציה עבור קלט של מחרוזת הכוללת בתוכה אותיות גדולות וקטנות.
+### fibonacciUpTo
+- testNegativeInput — זורקת חריגה במקרה של מספר שלילי.  
+- testZero — מחזירה רשימה (0).  
+- testOne — מחזירה רשימה (0, 1, 1).  
+- testTwo — מחזירה רשימה (0, 1, 1, 2).  
+- testMaxIntLimit — בדיקה עבור הקצה העליון של התחום החוקי.
 
-עבור פונקציית FilterEvens:
-- המתודה testEmptyList בודקת תקינות פונקציה עבור קלט ריק.
-- המתודה testAllEvenNumbers בודקת תקינות פונקציה עבור קלט של רשימה בעלת מספרים זוגיים בלבד.
-- המתודה testAllOddNumbers בודקת תקינות פונקציה עבור קלט של רשימה בעלת מספרים אי-זוגיים בלבד.
-- המתודה testMixedNumbers בודקת תקינות פונקציה עבור קלט של רשימה בעלת גם מספרים זוגיים וגם בעלת מספרים אי-זוגיים.
-- המתודה testNegativeNumbers בודקת תקינות פונקציה עבור קלט של רשימה בעלת מספרים שליליים.
+---
 
+### charFrequency
+- testCharFrequencyEmptyString — בדיקה עבור מחרוזת ריקה.  
+- testSingleCharForCharFreq — בדיקה עבור תו יחיד.  
+- testReaptedCharacters — בדיקה עבור כמה תווים מאותו סוג.  
+- testMultipleCharacters — בדיקה עבור מחרוזת עם תווים שונים.  
+- testWithSpacesAndSpecialChars — בדיקה עבור מחרוזת עם רווחים וסימנים מיוחדים.  
+- testCaseSensitivity — בדיקה עבור מחרוזת עם אותיות גדולות וקטנות.
+
+---
+
+### filterEvens
+- testEmptyList — בדיקה עבור רשימה ריקה.  
+- testAllEvenNumbers — בדיקה עבור רשימה עם מספרים זוגיים בלבד.  
+- testAllOddNumbers — בדיקה עבור רשימה עם מספרים אי-זוגיים בלבד.  
+- testMixedNumbers — בדיקה עבור רשימה עם מספרים זוגיים ואי-זוגיים.  
+- testNegativeNumbers — בדיקה עבור רשימה עם מספרים שליליים.
+
+---

@@ -28,38 +28,38 @@
 לאחר פתיחת הterminal יש לכתוב:
 
 דבר ראשון יש להירשם אל המערכת באמצעות שם משתמש ומייל שרשומים בgitHub:  
-git config  -- global user.name “[your name]”  
-git config  -- global user.email “[your email]”  
+`git config  -- global user.name “[your name]” `
+`git config  -- global user.email “[your email]”`  
 
 יש ליצור local repository:  
-git init  
+`git init`  
 
 יש להוסיף remote origin חדש:  
-git remote add origin “https://github.com/shush4439/Gradle_Project.git”  
+`git remote add origin “https://github.com/shush4439/Gradle_Project.git”`  
 
 לאחר מכן יש לעשות משיכה לקוד מהgithub. לאחר הפקודה המוצגת למטה תתבקשו להכניס שם משתמש וכתובת token במקום הסיסמה:  
-git pull origin master  
+`git pull origin master`  
 
 לאחר מכן תופיע התיקייה Gradle_Project ויש להיכנס אליה באמצעות הפקודה הבאה:  
-cd Gradle_Project  
+`cd Gradle_Project`  
 
 לשלבי גישה לקובץ App.java מהנתיב Gradle_Project:  
-cd app/src/main/java/org/example  
+`cd app/src/main/java/org/example`  
 
 לשלבי גישה לקובץ AppTest.java מהנתיב Gradle_Project:  
-cd app/src/test/java/org/example  
+`cd app/src/test/java/org/example`  
 
 ניתן להסתכל על שמות הקבצים באמצעות הפקודה:  
-ls -l  
+`ls -l`  
 
 ניתן להריץ כל קובץ על ידי הפקודה:  
-./[name of the file]  
+`./[name of the file]`  
 
 לכניסה לקוד הקובץ, יש לכתוב את הפקודה:  
-nano [name of the file]  
+`nano [name of the file]`  
 
 להרצת קובץ AppTest.java לצורך בדיקת תקינות הפונקציות (שבתוך הקובץ), מתוך הנתיב Gradle_Project:  
-./gradlew test  
+`./gradlew test`  
 
 ---
 

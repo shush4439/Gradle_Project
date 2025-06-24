@@ -1,22 +1,35 @@
-חברי הקבוצה: עדן לביא, אורי לוי, מאיה לוטואק
+חברי הקבוצה:
+עדן לביא, אורי לוי, מאיה לוטואק
 הפונקציות של עדן:
+
 add(int a, int b)
+
 isPrime(int n)
+
 reverse(String s)
 
 הפונקציות של מאיה:
+
 fibonacciUpTo(int n)
+
 charFrequency(String input)
+
 filterEvens(List<Integer> list)
 
 הפונקציות של אורי :
+
 factorial(int n)
+
 isPalindrome(String s)
+
 average(int[] arr)
+
 	
 
 שלבי הגישה לסקריפטים - מדריך למשתמש:
+
 לאחר פתיחת הterminal יש לכתוב:
+
 דבר ראשון יש להירשם אל המערכת באמצעות שם משתמש ומייל שרשומים בgitHub:
 git config  -- global user.name “[your name]”
 git config  -- global user.email “[your email]”

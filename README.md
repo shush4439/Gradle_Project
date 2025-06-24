@@ -35,7 +35,7 @@
 `git init`  
 
 יש להוסיף remote origin חדש:  
-`git remote add origin “https://github.com/shush4439/Gradle_Project.git”`  
+`git remote add origin “https://github.com/shush4439/Gradle_Project.git” `  
 
 לאחר מכן יש לעשות משיכה לקוד מהgithub. לאחר הפקודה המוצגת למטה תתבקשו להכניס שם משתמש וכתובת token במקום הסיסמה:  
 `git pull origin master`  

@@ -29,6 +29,7 @@
 
 דבר ראשון יש להירשם אל המערכת באמצעות שם משתמש ומייל שרשומים בgitHub:  
 `git config  -- global user.name “[your name]” `
+
 `git config  -- global user.email “[your email]”`  
 
 יש ליצור local repository:  

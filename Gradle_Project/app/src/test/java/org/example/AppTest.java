@@ -7,10 +7,6 @@ import org.junit.Test;
 import static org.junit.Assert.*;
 
 public class AppTest {
-    @Test public void emptyExampleTest(){
-        App classUnderTest = new App();
-        assertNotNull(classUnderTest);
-    }
 ////////Add Test:///////////////////
     @Test
     public void testAddPositiveNumbers() {
@@ -120,8 +116,6 @@ public class AppTest {
     public void testFactorialOfMaxSafeInput() {
         assertEquals(479001600, App.factorial(12));
     }
-
-}
 //////////// is polindrom Test:///////////////
     @Test
     public void testSimplePalindrome() {
@@ -188,4 +182,117 @@ public class AppTest {
             App.average(new int[]{});
         });
     }
+/////////////FibonacciUpTo test////////////////
+@Test
+    public void testNegativeInput() {
+        assertThrows(IllegalArgumentException.class, () -> {
+            fibonacciUpTo(-1);
+        });
+    }
+
+    @Test
+    public void testZero() {
+        List<Integer> result = fibonacciUpTo(0);
+        assertEquals(List.of(0), result);
+    }
+
+    @Test
+    public void testOne() {
+        List<Integer> result = fibonacciUpTo(1);
+        assertEquals(List.of(0, 1, 1), result);
+    }
+
+    @Test
+    public void testTwo() {
+        List<Integer> result = fibonacciUpTo(2);
+        assertEquals(List.of(0, 1, 1, 2), result);
+    }
+
+    @Test
+    public void testMaxIntLimit() {
+        List<Integer> result = fibonacciUpTo(Integer.MAX_VALUE);
+        assertFalse(result.isEmpty());
+        assertTrue(result.get(result.size() - 1) <= Integer.MAX_VALUE);
+        // Optional: Print size for sanity check
+        System.out.println("Fibonacci count up to Integer.MAX_VALUE: " + result.size());
+    }
+/////////////////CharFrequency Test: /////////////
+@Test
+    public void testEmptyString() {
+        Map<Character, Integer> result = charFrequency("");
+        assertTrue(result.isEmpty(), "Expected empty map for empty string");
+    }
+
+    @Test
+    public void testSingleCharacter() {
+        Map<Character, Integer> expected = Map.of('a', 1);
+        assertEquals(expected, charFrequency("a"));
+    }
+
+    @Test
+    public void testRepeatedCharacters() {
+        Map<Character, Integer> expected = Map.of('a', 3);
+        assertEquals(expected, charFrequency("aaa"));
+    }
+
+    @Test
+    public void testMultipleCharacters() {
+        Map<Character, Integer> expected = new HashMap<>();
+        expected.put('a', 2);
+        expected.put('b', 1);
+        expected.put('c', 1);
+        assertEquals(expected, charFrequency("abac"));
+    }
+
+    @Test
+    public void testWithSpacesAndSpecialChars() {
+        Map<Character, Integer> expected = new HashMap<>();
+        expected.put('!', 1);
+        expected.put(' ', 2);
+        expected.put('a', 1);
+        expected.put('b', 1);
+        assertEquals(expected, charFrequency("a b ! b"));
+    }
+
+    @Test
+    public void testCaseSensitivity() {
+        Map<Character, Integer> expected = new HashMap<>();
+        expected.put('a', 1);
+        expected.put('A', 1);
+        assertEquals(expected, charFrequency("aA"));
+    }
+///////////////FilterEvens Test:///////////////////
+    @Test
+    public void testEmptyList() {
+        List<Integer> result = filterEvens(List.of());
+        assertTrue(result.isEmpty(), "Expected empty list from empty input");
+    }
+
+    @Test
+    public void testAllEvenNumbers() {
+        List<Integer> input = List.of(2, 4, 6, 8);
+        List<Integer> result = filterEvens(input);
+        assertEquals(input, result, "Expected same list when all numbers are even");
+    }
+
+    @Test
+    public void testAllOddNumbers() {
+        List<Integer> result = filterEvens(List.of(1, 3, 5, 7));
+        assertTrue(result.isEmpty(), "Expected empty list when all numbers are odd");
+    }
+
+    @Test
+    public void testMixedNumbers() {
+        List<Integer> input = List.of(1, 2, 3, 4, 5);
+        List<Integer> expected = List.of(2, 4);
+        assertEquals(expected, filterEvens(input), "Expected only even numbers");
+    }
+
+    @Test
+    public void testNegativeNumbers() {
+        List<Integer> input = List.of(-3, -2, -1, 0, 1, 2);
+        List<Integer> expected = List.of(-2, 0, 2);
+        assertEquals(expected, filterEvens(input));
+    }
+//////////////////////////////////////////////////////
 }
